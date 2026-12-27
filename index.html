@@ -1,0 +1,383 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Modul digital Peserta Didik Berkebutuhan Khusus"><title>Peserta Didik Berkebutuhan Khusus</title><style>
+:root{--r:#b32636;--rd:#761b29;--g:#16734b;--gd:#0c4931;--gold:#efbd54;--ink:#26332d;--muted:#65736b;--line:#e2eae4}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}body{margin:0;background:#f5f8f5;color:var(--ink);font:15px/1.72 Inter,system-ui,Arial,sans-serif}
+aside{position:fixed;inset:0 auto 0 0;width:285px;background:linear-gradient(155deg,var(--gd),#102e23);color:#fff;padding:24px 17px;overflow:auto;z-index:9;display:flex;flex-direction:column}
+.brand{display:flex;gap:12px;align-items:center;border-bottom:1px solid #ffffff30;padding:5px 7px 22px}.mark{width:43px;height:43px;border-radius:13px;background:var(--gold);color:#64212b;display:grid;place-items:center;font-size:24px;font-weight:900}.brand b{display:block;font-size:14px}.brand small{font-size:10px;color:#b9d9c6;letter-spacing:.12em}
+.navtitle{font-size:10px;letter-spacing:.16em;color:#a8cdb7;font-weight:800;margin:22px 8px 9px}nav{display:grid;gap:4px}.navlink{display:flex;gap:10px;text-decoration:none;color:#e7f2eb;font-size:11px;line-height:1.4;padding:9px 10px;border-radius:9px}.navlink i{width:7px;height:7px;flex:none;border-radius:50%;background:var(--gold);margin-top:5px}.navlink:hover,.navlink.active{background:#ffffff20}
+.sidefoot{margin-top:auto;padding:17px 8px 0;border-top:1px solid #ffffff30;color:#bdd6c6;font-size:10px}.track{height:5px;background:#ffffff30;border-radius:8px;margin:9px 0}.fill{height:100%;width:0;background:var(--gold);border-radius:8px}
+main{margin-left:285px}.top{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:11px 28px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted)}button{cursor:pointer;font:inherit}.tool{background:#fff;border:1px solid var(--line);padding:7px 11px;border-radius:9px;margin-left:5px}.mobile{display:none}
+.wrap{max-width:1120px;margin:auto;padding:32px 38px 70px}.hero{background:linear-gradient(115deg,var(--rd),var(--r),#d34a43);color:white;padding:43px 44px;border-radius:24px;position:relative;overflow:hidden;box-shadow:0 14px 35px #173e2b12}.hero:after{content:"";position:absolute;width:320px;height:320px;border:1px solid #ffffff35;border-radius:50%;right:-70px;top:-155px;box-shadow:0 0 0 45px #ffffff0c,0 0 0 90px #ffffff08}.hero>*{position:relative;z-index:1}.pill{font-size:10px;letter-spacing:.14em;border:1px solid #ffffff55;background:#ffffff20;padding:6px 11px;border-radius:30px;font-weight:800}h1{font-size:clamp(34px,4.5vw,54px);line-height:1.05;letter-spacing:-.04em;margin:22px 0 13px}.hero p{max-width:690px;color:#ffe7e5;font-size:14px}.identity{display:flex;gap:20px;flex-wrap:wrap;border-top:1px solid #ffffff50;padding-top:17px;margin-top:24px;font-size:12px}.identity b{display:block;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#ffdbd8}
+.intro{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;margin:22px 0}.intro article,.quick article,.chapter,.panel,.quiz{background:white;border:1px solid var(--line);border-radius:17px;padding:22px;box-shadow:0 5px 18px #173e2b0a}.eyebrow,.chapter>small{font-size:10px;color:var(--r);letter-spacing:.15em;font-weight:900}.intro h2{font-size:20px;line-height:1.3;color:var(--gd);margin:7px 0}.intro p{font-size:12px;color:var(--muted);margin:0}.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin:18px 0 30px}.quick article{padding:16px}.quick b{font-size:21px}.quick h3{font-size:13px;color:var(--gd);margin:5px 0}.quick p{font-size:10px;color:var(--muted);line-height:1.5;margin:0}
+.chapter{padding:30px 34px;margin:23px 0;scroll-margin-top:75px}.chapter h2{font-size:24px;line-height:1.25;color:var(--gd);margin:8px 0 21px}.chapter h3.sub{font-size:17px;color:var(--rd);border-left:4px solid var(--gold);padding-left:11px;margin:26px 0 8px}.chapter h4.sub{font-size:14px;color:var(--g);margin:19px 0 6px}.chapter p{margin:0 0 12px;color:#3b4942}.lst{padding-left:22px;margin:7px 0 16px}.lst li{padding:3px 0}.tbl{overflow:auto;border:1px solid var(--line);border-radius:11px;margin:15px 0 21px}table{width:100%;border-collapse:collapse;min-width:540px;font-size:11px}th{background:var(--gd);color:#fff;text-align:left;padding:11px}td{padding:10px 11px;border-top:1px solid var(--line);vertical-align:top}tbody tr:nth-child(even){background:#f3f8f4}.finish{border-top:1px solid var(--line);padding-top:14px;margin-top:22px;color:var(--g);font-size:11px;font-weight:800}
+.panel{margin:25px 0;background:linear-gradient(140deg,#fff,#fff7f6)}.panel h2{color:var(--gd);font-size:22px;margin:5px 0}.panel p{font-size:12px;color:var(--muted)}.flow{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:20px}.node{width:min(100%,620px);display:grid;grid-template-columns:40px 1fr;gap:10px;padding:12px 14px;border:1px solid #eadada;border-radius:12px;background:white}.node b{grid-row:span 2;width:35px;height:35px;border-radius:10px;background:#fff0f0;color:var(--r);display:grid;place-items:center}.node strong{font-size:13px;color:var(--gd)}.node small{font-size:11px;color:var(--muted)}.arrow{color:var(--r);font-weight:900}.return{max-width:620px;margin:14px auto 0;text-align:center;padding:11px;border-radius:10px;background:#eaf7ef;color:var(--gd);font-size:12px;font-weight:800}.cycle{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:18px}.cycle div{background:white;border:1px solid #dcebe1;border-radius:12px;padding:13px 8px;text-align:center}.cycle b{display:grid;place-items:center;margin:0 auto 7px;background:var(--g);color:white;width:28px;height:28px;border-radius:50%}.cycle strong,.cycle small{display:block}.cycle strong{font-size:12px;color:var(--gd)}.cycle small{font-size:10px;color:var(--muted);line-height:1.35}
+.quiz{margin:25px 0;background:#fffdf8;border-color:#f0e4cb}.quiz h2{font-size:20px;color:var(--gd)}.choice{display:block;width:100%;text-align:left;padding:12px;margin:8px 0;border:1px solid var(--line);border-radius:10px;background:white;font-size:12px}.choice.correct{background:#eaf7ef;border-color:var(--g)}.choice.wrong{background:#fff0f0;border-color:var(--r)}#feedback{font-size:12px;font-weight:700;color:var(--gd);min-height:20px}footer{text-align:center;color:var(--muted);font-size:10px;padding:25px}
+@media(max-width:950px){aside{width:250px}main{margin-left:250px}.wrap{padding:25px 22px}.quick{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){aside{width:285px;transform:translateX(-105%);transition:.25s;box-shadow:10px 0 30px #0002}aside.open{transform:translateX(0)}main{margin-left:0}.mobile{display:inline-block}.top{padding:10px 12px}.wrap{padding:16px 12px 45px}.hero{padding:30px 22px}h1{font-size:36px}.intro{grid-template-columns:1fr}.chapter{padding:22px 17px}.chapter h2{font-size:21px}.cycle{grid-template-columns:repeat(2,1fr)}.cycle div:last-child{grid-column:span 2}}
+@media print{aside,.top{display:none!important}main{margin:0}.wrap{max-width:none;padding:0}.chapter,.panel{box-shadow:none;break-inside:avoid}}
+</style></head><body>
+<aside id="sidebar"><div class="brand"><div class="mark">✦</div><div><b>MODUL DIGITAL</b><small>PEMBELAJARAN INKLUSIF</small></div></div><div class="navtitle">NAVIGASI MATERI</div><nav><a href="#beranda" class="navlink active"><i></i>Beranda Modul</a><a href="#bab-1" class="navlink"><i></i>Pengantar dan Petunjuk Penggunaan</a><a href="#bab-2" class="navlink"><i></i>Capaian Pembelajaran</a><a href="#bab-3" class="navlink"><i></i>Peta Materi</a><a href="#bab-4" class="navlink"><i></i>BAB I. KONSEP DASAR PESERTA DIDIK BERKEBUTUHAN KHUSUS</a><a href="#bab-5" class="navlink"><i></i>BAB II. JENIS-JENIS KEBUTUHAN KHUSUS DAN KARAKTERISTIK</a><a href="#bab-6" class="navlink"><i></i>BAB III. IDENTIFIKASI DAN ASESMEN PENDIDIKAN</a><a href="#bab-7" class="navlink"><i></i>BAB IV. DARI IDENTIFIKASI KE LAYANAN PEMBELAJARAN</a><a href="#bab-8" class="navlink"><i></i>BAB V. STUDI KASUS DAN APLIKASI</a><a href="#bab-9" class="navlink"><i></i>BAB VI. CONTOH INSTRUMEN IDENTIFIKASI AWAL</a><a href="#bab-10" class="navlink"><i></i>BAB VII. RANGKUMAN</a><a href="#bab-11" class="navlink"><i></i>BAB VIII. LATIHAN DAN EVALUASI</a><a href="#bab-12" class="navlink"><i></i>DAFTAR PUSTAKA DAN RUJUKAN TERPILIH</a><a href="#bab-13" class="navlink"><i></i>CATATAN AKADEMIK DAN PEMBARUAN</a><a href="#visual-alur" class="navlink"><i></i>Visualisasi Alur Identifikasi</a><a href="#cek" class="navlink"><i></i>Cek Pemahaman</a></nav><div class="sidefoot">PROGRES MEMBACA<div class="track"><div class="fill" id="fill"></div></div><span id="pct">0% selesai</span><br><br>Dr. Ifit Novita Sari, S. Sos., M. Pd.<br>PBSI FKIP Universitas Islam Malang</div></aside>
+<main><div class="top"><div><button class="tool mobile" id="menu">☰</button> Pembelajaran / Pendidikan Inklusif / <b>PDBK</b></div><div><button class="tool" onclick="window.print()">Cetak / PDF</button><button class="tool" id="up">Ke atas ↑</button></div></div><div class="wrap">
+<section class="hero" id="beranda"><span class="pill">MODUL DIGITAL • PENDIDIKAN INKLUSIF</span><h1>Peserta Didik<br>Berkebutuhan Khusus</h1><p>Memahami keragaman kebutuhan belajar, mengenali karakteristik peserta didik, dan melakukan identifikasi awal secara etis untuk membangun pembelajaran yang aksesibel, adil, dan bermakna.</p><div class="identity"><div><b>Penulis/Pengembang</b>Dr. Ifit Novita Sari, S. Sos., M. Pd.</div><div><b>Institusi</b>PBSI FKIP Universitas Islam Malang</div></div></section>
+<div class="intro"><article><span class="eyebrow">SELAMAT DATANG</span><h2>Setiap peserta didik memiliki cara belajar yang unik.</h2><p>Modul ini mengajak Anda melihat kebutuhan khusus melalui perspektif kekuatan, hak, akses, dan dukungan. Tujuan identifikasi bukan memberi label, melainkan menemukan penyesuaian yang membantu peserta didik berkembang.</p></article><article><span class="eyebrow">CARA MENGGUNAKAN</span><h2>Jelajahi materi secara bertahap.</h2><p>Gunakan navigasi kiri untuk berpindah bagian. Bagan merangkum proses identifikasi. Tombol cetak dapat menyimpan tampilan sebagai PDF.</p></article></div>
+<div class="quick"><article><b>🎯</b><h3>Tujuan belajar</h3><p>Memahami konsep, ragam kebutuhan, dan prinsip pendidikan inklusif.</p></article><article><b>🔎</b><h3>Identifikasi</h3><p>Mengamati bukti dan konteks sebelum menentukan tindak lanjut.</p></article><article><b>🤝</b><h3>Kolaborasi</h3><p>Melibatkan peserta didik, keluarga, sekolah, dan profesional.</p></article><article><b>🌱</b><h3>Dukungan</h3><p>Mengembangkan akomodasi yang layak dan berpusat pada individu.</p></article></div><section class="chapter" id="bab-1"><small>BAGIAN 01</small><h2>Pengantar dan Petunjuk Penggunaan</h2><p>BAHAN AJAR</p>
+<p>PESERTA DIDIK<br>BERKEBUTUHAN KHUSUS</p>
+<p>Jenis-Jenis Kebutuhan Khusus, Karakteristik, dan Identifikasi</p>
+<p>Materi lengkap dan terstruktur untuk pembelajaran calon pendidik</p>
+<p>Disusun untuk bahan pembelajaran akademik</p>
+<p>Desember 2026</p>
+<p>PENGANTAR DAN PETUNJUK PENGGUNAAN</p>
+<p>Materi ini membahas peserta didik berkebutuhan khusus (PDBK) dari perspektif pendidikan inklusif dan pemenuhan hak belajar. Fokusnya bukan memberi label atau mendiagnosis peserta didik, melainkan memahami variasi fungsi, hambatan partisipasi, kekuatan, serta dukungan yang diperlukan agar setiap peserta didik dapat belajar secara bermakna.</p>
+<p>Materi menggabungkan kerangka kebijakan Indonesia, panduan pelaksanaan pendidikan inklusif, dan prinsip-prinsip identifikasi serta asesmen pendidikan. Istilah dan klasifikasi digunakan untuk membantu perencanaan layanan; kategori tidak boleh diperlakukan sebagai gambaran tunggal tentang kemampuan seseorang.</p><div class="finish">✓ Selesai membaca bagian ini</div></section><section class="chapter" id="bab-2"><small>BAGIAN 02</small><h2>Capaian Pembelajaran</h2><ul class="lst">
+<li>Menjelaskan konsep PDBK, kebutuhan belajar, disabilitas, dan pendidikan inklusif.</li>
+<li>Menguraikan ragam kebutuhan khusus beserta karakteristik yang mungkin muncul dalam konteks belajar.</li>
+<li>Membedakan identifikasi awal, asesmen pendidikan, dan diagnosis klinis.</li>
+<li>Merancang langkah identifikasi awal yang etis, sistematis, kolaboratif, dan berbasis bukti.</li>
+<li>Merumuskan rekomendasi akomodasi pembelajaran berdasarkan kekuatan dan kebutuhan individual.</li>
+</ul><div class="finish">✓ Selesai membaca bagian ini</div></section><section class="chapter" id="bab-3"><small>BAGIAN 03</small><h2>Peta Materi</h2><ul class="lst">
+<li>Konsep dasar dan landasan hak pendidikan</li>
+<li>Jenis-jenis kebutuhan khusus dan karakteristiknya</li>
+<li>Identifikasi, asesmen, dan penyusunan profil belajar</li>
+<li>Akomodasi pembelajaran dan kolaborasi layanan</li>
+<li>Studi kasus, instrumen pengamatan, latihan, dan rujukan</li>
+</ul><div class="finish">✓ Selesai membaca bagian ini</div></section><section class="chapter" id="bab-4"><small>BAGIAN 04</small><h2>BAB I. KONSEP DASAR PESERTA DIDIK BERKEBUTUHAN KHUSUS</h2><h3 class="sub">1.1 Pengertian PDBK</h3>
+<p>Peserta didik berkebutuhan khusus adalah peserta didik yang karena kondisi fungsi tubuh, sensorik, intelektual, komunikasi, perilaku, emosi, perkembangan, atau kombinasi faktor-faktor tersebut memerlukan dukungan, penyesuaian, atau layanan pendidikan tertentu agar dapat mengakses, berpartisipasi, dan mencapai hasil belajar. Dalam praktik pendidikan inklusif, istilah PDBK dipakai sebagai istilah payung yang berorientasi pada kebutuhan dukungan, bukan sebagai penilaian atas nilai atau martabat seseorang.</p>
+<p>Kebutuhan khusus tidak selalu tampak secara kasatmata. Ada kebutuhan yang terlihat, seperti penggunaan kursi roda atau alat bantu dengar, dan ada yang tidak langsung terlihat, seperti disleksia, ADHD, autisme, gangguan kecemasan, atau kondisi kesehatan kronis. Kebutuhan juga dapat bersifat sementara, situasional, menetap, ringan, sedang, atau intensif; intensitas dukungan dapat berubah seiring waktu dan konteks.</p>
+<h3 class="sub">1.2 Pembedaan istilah penting</h3>
+<div class="tbl"><table><thead><tr><th>Istilah</th><th>Makna dalam konteks pendidikan</th></tr></thead><tbody>
+<tr><td>PDBK</td><td>Istilah pendidikan yang menekankan kebutuhan dukungan agar peserta didik dapat belajar dan berpartisipasi.</td></tr>
+<tr><td>Penyandang disabilitas</td><td>Istilah hak dan hukum untuk orang yang memiliki keterbatasan jangka panjang dan ketika berinteraksi dengan lingkungan dapat mengalami hambatan untuk berpartisipasi penuh dan efektif.</td></tr>
+<tr><td>Hambatan belajar dan partisipasi</td><td>Kesulitan yang muncul dari interaksi karakteristik individu dengan tuntutan pembelajaran, sikap, komunikasi, sarana, atau lingkungan.</td></tr>
+<tr><td>Identifikasi</td><td>Penjaringan awal untuk mengenali indikasi kebutuhan dukungan dan menentukan tindak lanjut pendidikan.</td></tr>
+<tr><td>Asesmen pendidikan</td><td>Pengumpulan informasi sistematis tentang kemampuan, kebutuhan, kekuatan, konteks, dan dukungan yang efektif.</td></tr>
+<tr><td>Diagnosis klinis</td><td>Penetapan kondisi medis/psikologis oleh tenaga profesional yang berwenang; bukan kewenangan guru.</td></tr>
+</tbody></table></div>
+<h3 class="sub">1.3 Perspektif ekologis dan biopsikososial</h3>
+<p>Kebutuhan belajar tidak dapat dipahami hanya dengan melihat kondisi individu. Hambatan dapat timbul karena interaksi antara fungsi tubuh dan lingkungan. Peserta didik dengan hambatan mobilitas, misalnya, mungkin dapat mengikuti pembelajaran dengan baik apabila gedung memiliki jalur landai, ruang kelas mudah diakses, meja sesuai, dan tersedia toilet aksesibel. Sebaliknya, tangga tanpa alternatif akses dapat menciptakan hambatan partisipasi.</p>
+<p>Karena itu, guru perlu mengamati tiga hal secara bersamaan: (1) kemampuan dan kebutuhan peserta didik; (2) tuntutan tugas atau kegiatan belajar; dan (3) dukungan maupun hambatan lingkungan. Pertanyaan yang tepat bukan hanya “apa kekurangan anak?”, melainkan “dalam kondisi apa peserta didik dapat berhasil, apa yang menghalangi, dan penyesuaian apa yang membantu?”.</p>
+<h3 class="sub">1.4 Prinsip pendidikan inklusif</h3>
+<ul class="lst">
+<li>Kesetaraan hak dan nondiskriminasi: setiap peserta didik berhak memperoleh pendidikan bermutu.</li>
+<li>Penghargaan terhadap keberagaman: perbedaan dipandang sebagai bagian wajar dari komunitas belajar.</li>
+<li>Partisipasi bermakna: peserta didik tidak cukup hanya hadir; mereka perlu terlibat dalam pembelajaran, interaksi sosial, dan kegiatan sekolah.</li>
+<li>Aksesibilitas dan akomodasi yang layak: lingkungan, komunikasi, bahan ajar, teknologi, dan penilaian disesuaikan bila diperlukan.</li>
+<li>Berpusat pada peserta didik: keputusan didasarkan pada kekuatan, minat, kebutuhan, suara peserta didik, dan informasi keluarga.</li>
+<li>Kolaborasi: guru, keluarga, pimpinan sekolah, guru pembimbing khusus, tenaga kesehatan/terapis, dan komunitas bekerja sesuai peran.</li>
+<li>Evaluasi berkelanjutan: dukungan ditinjau berdasarkan kemajuan dan efektivitas, bukan dipertahankan tanpa evaluasi.</li>
+</ul>
+<h3 class="sub">1.5 Landasan kebijakan Indonesia</h3>
+<p>Landasan hukum utama yang perlu dibaca bersama adalah UUD Negara Republik Indonesia Tahun 1945, Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional, Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas, Peraturan Pemerintah Nomor 13 Tahun 2020 tentang Akomodasi yang Layak untuk Peserta Didik Penyandang Disabilitas, serta Permendikbudristek Nomor 48 Tahun 2023 tentang Akomodasi yang Layak pada satuan pendidikan. Basis data peraturan BPK mencatat Permendikbudristek 48/2023 berstatus berlaku dan mencabut Permendiknas 70/2009; karena itu, Permendiknas 70/2009 tidak boleh diperlakukan sebagai regulasi yang masih berlaku.</p>
+<p>Permendikbudristek 48/2023 mengatur fasilitasi akomodasi yang layak melalui dukungan anggaran, sarana-prasarana, pendidik dan tenaga kependidikan, kurikulum, serta pembentukan Unit Layanan Disabilitas (ULD). Dalam penerapan di sekolah/perguruan tinggi, ketentuan tersebut perlu dibaca bersama peraturan teknis dan kebijakan kurikulum yang berlaku.</p>
+<h3 class="sub">1.6 Akomodasi yang layak</h3>
+<p>Akomodasi yang layak adalah modifikasi dan penyesuaian yang diperlukan dan sesuai untuk menjamin penikmatan atau pelaksanaan hak atas dasar kesetaraan. Dalam pembelajaran, akomodasi dapat berupa penyediaan materi dalam format aksesibel, waktu tambahan, tempat duduk strategis, juru bahasa isyarat, teknologi bantu, instruksi bertahap, alternatif cara menjawab, atau penyesuaian lingkungan. Akomodasi tidak otomatis berarti menurunkan tujuan belajar; sering kali yang diubah adalah cara mengakses materi atau menunjukkan kompetensi.</p><div class="finish">✓ Selesai membaca bagian ini</div></section><section class="chapter" id="bab-5"><small>BAGIAN 05</small><h2>BAB II. JENIS-JENIS KEBUTUHAN KHUSUS DAN KARAKTERISTIK</h2><p>Klasifikasi berikut merupakan peta praktis untuk memahami kemungkinan kebutuhan dukungan. Karakteristik yang disebutkan adalah contoh kecenderungan, bukan daftar gejala yang harus dimiliki semua individu. Tidak semua ciri akan muncul pada setiap peserta didik, dan satu peserta didik dapat memiliki lebih dari satu kondisi atau kebutuhan.</p>
+<h3 class="sub">2.1 Hambatan penglihatan (tunanetra/low vision)</h3>
+<p>Hambatan penglihatan mencakup kondisi kehilangan penglihatan sebagian atau seluruhnya yang berdampak pada akses informasi visual. Istilah low vision merujuk pada penglihatan yang masih dapat digunakan dengan bantuan atau strategi tertentu, sedangkan kebutaan merujuk pada kehilangan penglihatan yang sangat berat. Pengukuran fungsi penglihatan dan penentuan alat bantu dilakukan oleh tenaga profesional terkait.</p>
+<p>Karakteristik yang mungkin terlihat: kesulitan membaca tulisan kecil atau kontras rendah; mendekatkan wajah ke bahan; kesulitan mengenali objek dari jauh; orientasi ruang dan mobilitas memerlukan strategi khusus; lebih mengandalkan pendengaran, perabaan, atau teknologi pembaca layar. Peserta didik dapat memiliki kemampuan akademik dan intelektual yang beragam.</p>
+<p>Dukungan pembelajaran: bahan cetak huruf besar dan kontras baik; dokumen digital yang kompatibel dengan pembaca layar; deskripsi verbal atas gambar, grafik, dan demonstrasi; bahan taktil/model tiga dimensi; penataan ruang konsisten; pemberitahuan sebelum perubahan tata letak; waktu eksplorasi dan latihan orientasi-mobilitas.</p>
+<h3 class="sub">2.2 Hambatan pendengaran (tuli/kurang dengar)</h3>
+<p>Hambatan pendengaran adalah berkurangnya kemampuan mendengar dengan tingkat dan pola yang beragam. Dampaknya bergantung pada derajat kehilangan pendengaran, usia terjadinya, akses terhadap bahasa, penggunaan alat bantu, dan lingkungan komunikasi. Sebagian peserta didik menggunakan bahasa isyarat, sebagian menggunakan bahasa lisan, alat bantu dengar atau implan koklea, dan sebagian menggunakan kombinasi.</p>
+<p>Karakteristik yang mungkin muncul: kesulitan menangkap instruksi lisan terutama di ruang bising; sering meminta pengulangan; perkembangan bahasa lisan atau pemahaman kosakata dapat berbeda; kesulitan mengikuti diskusi jika pembicara tidak terlihat; salah memahami informasi yang disampaikan sambil membelakangi kelas. Hal ini tidak menunjukkan rendahnya kecerdasan.</p>
+<p>Dukungan: berbicara menghadap peserta didik dengan artikulasi wajar; pastikan pencahayaan wajah baik; kurangi kebisingan; tulis instruksi dan kata kunci; gunakan visual, teks, caption, atau juru bahasa isyarat sesuai kebutuhan; atur giliran bicara; periksa pemahaman dengan meminta peserta didik menjelaskan kembali, bukan sekadar bertanya “sudah paham?”.</p>
+<h3 class="sub">2.3 Hambatan fisik dan motorik</h3>
+<p>Hambatan fisik/motorik memengaruhi gerak, koordinasi, kekuatan, keseimbangan, ketahanan, atau manipulasi benda. Kondisi dapat berkaitan dengan cerebral palsy, spina bifida, distrofi otot, amputasi, cedera, atau kondisi neuromotor lain. Dampak fungsional berbeda-beda.</p>
+<p>Karakteristik yang mungkin muncul: kesulitan berjalan, berpindah tempat, mempertahankan posisi duduk, menulis tangan, menggunakan alat, atau mengatur kecepatan gerak; kelelahan; kebutuhan jeda atau bantuan mobilitas. Hambatan motorik tidak dengan sendirinya menunjukkan hambatan intelektual.</p>
+<p>Dukungan: akses tanpa tangga atau jalur alternatif; meja dan kursi ergonomis; ruang gerak memadai; alat tulis adaptif, keyboard, atau speech-to-text; pilihan respons lisan/digital; waktu tambahan; pengaturan jadwal agar perjalanan antarkelas realistis; prosedur evakuasi yang aman.</p>
+<h3 class="sub">2.4 Hambatan intelektual</h3>
+<p>Disabilitas intelektual ditandai oleh keterbatasan bermakna pada fungsi intelektual dan perilaku adaptif yang muncul selama masa perkembangan. Fungsi adaptif mencakup keterampilan konseptual, sosial, dan praktis dalam kehidupan sehari-hari. Penetapan diagnosis memerlukan asesmen profesional yang komprehensif; guru tidak menetapkan diagnosis berdasarkan nilai akademik atau satu tes.</p>
+<p>Karakteristik yang mungkin muncul: memerlukan waktu lebih panjang untuk memahami konsep abstrak; belajar lebih efektif melalui contoh konkret, pengulangan, pemodelan, dan latihan dalam konteks nyata; memerlukan dukungan untuk generalisasi keterampilan; kemampuan komunikasi, kemandirian, dan sosial bervariasi.</p>
+<p>Dukungan: tujuan pembelajaran bertahap dan terukur; instruksi singkat satu per satu; alat bantu visual; latihan berulang dalam situasi bermakna; pengajaran keterampilan fungsional; penguatan positif; penilaian autentik; dukungan kemandirian tanpa mengambil alih semua tugas.</p>
+<h3 class="sub">2.5 Autisme (spektrum autisme)</h3>
+<p>Autisme merupakan kondisi perkembangan saraf yang berkaitan dengan perbedaan/karakteristik komunikasi dan interaksi sosial serta pola perilaku, minat, atau aktivitas yang terbatas dan berulang. Disebut spektrum karena profil kemampuan, kebutuhan dukungan, cara berkomunikasi, sensitivitas sensorik, dan tingkat kemandirian sangat beragam.</p>
+<p>Karakteristik yang mungkin muncul: komunikasi verbal dan nonverbal yang berbeda; kesulitan membaca isyarat sosial yang tidak eksplisit; kebutuhan pada rutinitas atau prediktabilitas; minat yang sangat mendalam; gerakan berulang atau stimming; sensitivitas terhadap suara, cahaya, tekstur, atau keramaian; perbedaan dalam pemrosesan bahasa dan fungsi eksekutif. Sebagian peserta didik memiliki kemampuan bahasa dan akademik tinggi, sebagian membutuhkan dukungan intensif.</p>
+<p>Dukungan: jadwal visual; pemberitahuan perubahan; bahasa konkret dan eksplisit; instruksi dipecah menjadi langkah; pilihan cara berkomunikasi (ucapan, tulisan, gambar, AAC); ruang tenang atau jeda sensorik; memanfaatkan minat sebagai jembatan belajar; tidak memaksa kontak mata atau menghentikan gerakan regulasi diri yang aman.</p>
+<h3 class="sub">2.6 ADHD (gangguan pemusatan perhatian/hiperaktivitas)</h3>
+<p>ADHD adalah kondisi perkembangan saraf yang ditandai pola menetap berupa kesulitan perhatian dan/atau hiperaktivitas-impulsivitas yang tidak sesuai tahap perkembangan dan berdampak pada fungsi di lebih dari satu konteks. Presentasi dapat dominan kurang perhatian, dominan hiperaktif-impulsif, atau kombinasi.</p>
+<p>Karakteristik yang mungkin muncul: sulit mempertahankan fokus pada tugas panjang; mudah terdistraksi; lupa instruksi atau barang; kesulitan mengatur waktu dan urutan kerja; bergerak atau berbicara berlebihan; menyela atau sulit menunggu giliran. Perilaku ini bukan otomatis tanda malas atau kurang disiplin.</p>
+<p>Dukungan: tugas dibagi menjadi segmen pendek; instruksi tertulis dan lisan; daftar cek; pengingat visual; jeda gerak terencana; tempat duduk dengan gangguan minimal; umpan balik cepat dan spesifik; pengajaran eksplisit tentang perencanaan, pengorganisasian, dan pemantauan diri.</p>
+<h3 class="sub">2.7 Kesulitan belajar spesifik</h3>
+<p>Kesulitan belajar spesifik merupakan kesulitan yang menetap pada keterampilan akademik tertentu meskipun peserta didik memperoleh kesempatan belajar yang memadai. Contoh yang sering dibahas adalah disleksia (membaca/akurasi atau kelancaran membaca), disgrafia (aspek menulis/ekspresi tertulis), dan diskalkulia (pemahaman bilangan dan matematika). Istilah ini tidak berarti peserta didik tidak cerdas.</p>
+<p>Karakteristik: membaca lambat atau tidak akurat; kesulitan menghubungkan bunyi dan huruf; ejaan tidak konsisten; tulisan tangan atau organisasi tulisan menantang; kesulitan memahami besaran, fakta bilangan, atau prosedur matematika. Identifikasi perlu mempertimbangkan riwayat pembelajaran, bahasa pengantar, kualitas pengajaran, penglihatan/pendengaran, dan faktor lain.</p>
+<p>Dukungan: pengajaran eksplisit dan sistematis; latihan fonologis dan hubungan huruf-bunyi untuk kesulitan membaca; teknologi text-to-speech/speech-to-text; bahan dengan tata letak jelas; waktu tambahan; alternatif penilaian yang tetap mengukur kompetensi sasaran; pembelajaran matematika dengan representasi konkret-visual.</p>
+<h3 class="sub">2.8 Gangguan komunikasi dan bahasa</h3>
+<p>Kebutuhan komunikasi dapat meliputi gangguan bahasa reseptif/ekspresif, gangguan bunyi bicara, gagap, atau kebutuhan komunikasi kompleks. Sebagian peserta didik memahami lebih banyak daripada yang dapat diungkapkan; sebagian memerlukan waktu pemrosesan, dukungan visual, atau komunikasi augmentatif dan alternatif (AAC).</p>
+<p>Karakteristik: kesulitan memahami kalimat kompleks; kosakata terbatas; kesulitan menyusun cerita atau menjelaskan gagasan; pengucapan sulit dipahami; kelancaran bicara terganggu; atau menggunakan gestur, simbol, papan komunikasi, dan perangkat AAC.</p>
+<p>Dukungan: gunakan kalimat jelas dan tidak terlalu panjang; beri waktu tunggu; periksa pemahaman; sediakan pilihan respons lisan, tulisan, gambar, atau AAC; jangan menyelesaikan kalimat peserta didik secara tergesa-gesa; konsultasikan dengan terapis wicara bila diperlukan.</p>
+<h3 class="sub">2.9 Hambatan emosi dan perilaku / kebutuhan kesehatan mental</h3>
+<p>Sebagian peserta didik mengalami kesulitan regulasi emosi, kecemasan, suasana hati, trauma, atau perilaku yang mengganggu fungsi belajar. Perilaku yang tampak merupakan sinyal yang perlu dipahami dalam konteks, bukan alasan untuk memberi cap “nakal” atau “bermasalah”. Kondisi psikologis tidak boleh disimpulkan dari satu kejadian.</p>
+<p>Karakteristik yang mungkin muncul: menarik diri; sering absen; mudah cemas; ledakan emosi; kesulitan mengelola frustrasi; perubahan drastis dalam partisipasi; konflik sosial; atau keluhan fisik yang berkaitan dengan stres. Perlu dibedakan antara perilaku sesaat, respons terhadap lingkungan, dan pola menetap.</p>
+<p>Dukungan: hubungan aman dan suportif; rutinitas yang dapat diprediksi; pengajaran keterampilan regulasi emosi; pendekatan disiplin positif; rencana dukungan perilaku berbasis fungsi; koordinasi dengan keluarga dan profesional. Jika ada risiko keselamatan atau indikasi menyakiti diri/orang lain, ikuti prosedur perlindungan dan rujukan segera.</p>
+<h3 class="sub">2.10 Hambatan majemuk</h3>
+<p>Hambatan majemuk terjadi ketika peserta didik memiliki dua atau lebih kondisi/hambatan yang berinteraksi dan menimbulkan kebutuhan dukungan kompleks. Contoh: hambatan penglihatan sekaligus hambatan intelektual; hambatan pendengaran dan motorik; atau autisme dengan kebutuhan komunikasi kompleks. Dampak gabungan tidak selalu dapat dipahami dengan menjumlahkan karakteristik masing-masing kategori.</p>
+<p>Dukungan harus dirancang secara individual melalui koordinasi lintas profesi dan keluarga. Prioritaskan akses komunikasi, keselamatan, partisipasi, keterampilan fungsional, serta tujuan akademik yang bermakna.</p>
+<h3 class="sub">2.11 Potensi kecerdasan dan/atau bakat istimewa</h3>
+<p>Peserta didik dengan potensi kecerdasan dan/atau bakat istimewa dapat menunjukkan kemampuan atau performa jauh di atas teman sebaya pada satu atau beberapa bidang, misalnya penalaran, bahasa, matematika, seni, kepemimpinan, kreativitas, atau keterampilan tertentu. Potensi tinggi tidak selalu tampak pada nilai rapor; dapat pula disertai ketidakseimbangan perkembangan atau kebutuhan dukungan lain.</p>
+<p>Karakteristik yang mungkin muncul: belajar cepat pada bidang minat; rasa ingin tahu mendalam; kemampuan menghubungkan konsep; kreativitas; sensitivitas atau perfeksionisme; kebosanan ketika materi terlalu mudah. Peserta didik berbakat juga dapat memiliki disabilitas atau kesulitan belajar (twice-exceptional), sehingga kekuatan dan kebutuhannya sama-sama perlu dikenali.</p>
+<p>Dukungan: pengayaan, pendalaman, proyek terbuka, akselerasi sesuai kesiapan, pilihan produk belajar, mentor, dan dukungan sosial-emosional. Hindari menganggap peserta didik berbakat selalu mampu mengatur diri tanpa bantuan.</p>
+<h3 class="sub">2.12 Kondisi kesehatan kronis dan kebutuhan medis</h3>
+<p>Beberapa peserta didik memiliki kondisi kesehatan jangka panjang seperti epilepsi, diabetes, asma berat, penyakit jantung, gangguan imun, atau kondisi lain yang memengaruhi kehadiran, stamina, konsentrasi, dan keselamatan. Tidak semua kondisi medis merupakan disabilitas, tetapi dapat memerlukan penyesuaian pendidikan dan rencana kesehatan.</p>
+<p>Dukungan: komunikasi dengan keluarga dan tenaga kesehatan sesuai persetujuan; rencana penanganan darurat; fleksibilitas kehadiran/tugas; akses obat atau perawatan sesuai kebijakan; pengaturan aktivitas fisik; dan perlindungan privasi informasi kesehatan.</p>
+<h3 class="sub">2.13 Ringkasan perbandingan kebutuhan dukungan</h3>
+<div class="tbl"><table><thead><tr><th>Kelompok kebutuhan</th><th>Area yang perlu diamati</th><th>Contoh dukungan awal</th></tr></thead><tbody>
+<tr><td>Penglihatan</td><td>Akses teks/gambar, orientasi, mobilitas</td><td>Format digital aksesibel, huruf besar, deskripsi verbal, bahan taktil</td></tr>
+<tr><td>Pendengaran</td><td>Akses instruksi dan komunikasi</td><td>Teks/caption, visual, posisi menghadap, juru bahasa isyarat sesuai kebutuhan</td></tr>
+<tr><td>Fisik/motorik</td><td>Mobilitas, posisi, manipulasi alat, stamina</td><td>Akses fisik, alat adaptif, waktu tambahan, alternatif respons</td></tr>
+<tr><td>Intelektual</td><td>Konsep, adaptasi, keterampilan adaptif</td><td>Instruksi bertahap, konkret, pengulangan, latihan fungsional</td></tr>
+<tr><td>Autisme</td><td>Komunikasi sosial, fleksibilitas, sensorik</td><td>Jadwal visual, instruksi eksplisit, AAC, penyesuaian sensorik</td></tr>
+<tr><td>ADHD</td><td>Atensi, impuls, organisasi, regulasi diri</td><td>Segmentasi tugas, checklist, jeda gerak, pengingat</td></tr>
+<tr><td>Kesulitan belajar spesifik</td><td>Membaca, menulis, matematika</td><td>Pengajaran eksplisit, teknologi bantu, alternatif cara merespons</td></tr>
+<tr><td>Komunikasi/bahasa</td><td>Memahami dan mengekspresikan pesan</td><td>Waktu tunggu, bahasa jelas, visual, AAC</td></tr>
+<tr><td>Emosi/perilaku</td><td>Regulasi emosi, rasa aman, relasi</td><td>Dukungan positif, rutinitas, strategi regulasi, rujukan bila perlu</td></tr>
+<tr><td>Hambatan majemuk</td><td>Interaksi berbagai kebutuhan</td><td>Rencana individual dan kolaborasi lintas profesi</td></tr>
+<tr><td>Bakat istimewa</td><td>Kedalaman, kecepatan, kreativitas</td><td>Pengayaan, akselerasi sesuai kesiapan, mentoring</td></tr>
+<tr><td>Kesehatan kronis</td><td>Stamina, kehadiran, keselamatan</td><td>Rencana kesehatan, fleksibilitas, prosedur darurat</td></tr>
+</tbody></table></div><div class="finish">✓ Selesai membaca bagian ini</div></section><section class="chapter" id="bab-6"><small>BAGIAN 06</small><h2>BAB III. IDENTIFIKASI DAN ASESMEN PENDIDIKAN</h2><h3 class="sub">3.1 Pengertian dan tujuan identifikasi</h3>
+<p>Identifikasi adalah proses penjaringan awal untuk menemukan peserta didik yang menunjukkan indikasi hambatan belajar atau kebutuhan dukungan tertentu. Panduan Pelaksanaan Pendidikan Inklusif (BSKAP, 2022) menegaskan bahwa identifikasi membantu mengenali keberagaman dan dugaan hambatan, sedangkan asesmen menggali lebih jauh masalah, hambatan, keunggulan, serta kebutuhan layanan. Identifikasi bukan diagnosis.</p>
+<ul class="lst">
+<li>Menemukan kebutuhan dukungan sedini mungkin agar peserta didik tidak menunggu sampai mengalami kegagalan berulang.</li>
+<li>Mengumpulkan informasi awal dari berbagai situasi dan sumber, bukan berdasarkan kesan tunggal.</li>
+<li>Mengidentifikasi kekuatan, minat, strategi yang telah berhasil, serta hambatan lingkungan.</li>
+<li>Menentukan apakah diperlukan asesmen lebih mendalam, akomodasi segera, atau rujukan profesional.</li>
+<li>Menjadi dasar penyusunan profil belajar dan perencanaan pembelajaran yang responsif.</li>
+</ul>
+<h3 class="sub">3.2 Identifikasi, asesmen, dan diagnosis: perbedaannya</h3>
+<div class="tbl"><table><thead><tr><th>Aspek</th><th>Identifikasi awal</th><th>Asesmen pendidikan</th><th>Diagnosis profesional</th></tr></thead><tbody>
+<tr><td>Tujuan</td><td>Mendeteksi indikasi kebutuhan dukungan</td><td>Memetakan profil kemampuan, kebutuhan, hambatan, dan strategi efektif</td><td>Menentukan kondisi klinis/diagnostik sesuai standar profesi</td></tr>
+<tr><td>Pelaksana</td><td>Guru, wali kelas, BK, GPK, keluarga melalui pengamatan</td><td>Guru dan tim sekolah; dapat melibatkan ahli</td><td>Psikolog, dokter, audiolog, terapis, atau tenaga berwenang</td></tr>
+<tr><td>Metode</td><td>Observasi, wawancara, telaah hasil belajar, daftar cek</td><td>Analisis tugas, asesmen akademik/fungsional, wawancara, observasi lintas konteks</td><td>Prosedur klinis dan instrumen standar sesuai bidang</td></tr>
+<tr><td>Hasil</td><td>Dugaan awal dan rekomendasi tindak lanjut</td><td>Profil belajar dan rekomendasi akomodasi/program</td><td>Kesimpulan diagnosis dan rekomendasi klinis</td></tr>
+<tr><td>Batas</td><td>Tidak menetapkan label/diagnosis</td><td>Tidak menggantikan diagnosis klinis</td><td>Tidak otomatis menentukan seluruh strategi pedagogis</td></tr>
+</tbody></table></div>
+<h3 class="sub">3.3 Prinsip identifikasi yang baik</h3>
+<ul class="lst">
+<li>Berbasis bukti: catat perilaku atau performa yang dapat diamati, waktu, situasi, dan frekuensinya.</li>
+<li>Multisumber: gabungkan informasi peserta didik, keluarga, guru, hasil karya, catatan kehadiran, dan tenaga profesional bila tersedia.</li>
+<li>Multikonteks: amati dalam lebih dari satu kegiatan dan lingkungan, misalnya pembelajaran, istirahat, kerja kelompok, dan rumah.</li>
+<li>Berorientasi kekuatan: dokumentasikan hal yang dikuasai, minat, cara komunikasi, dan kondisi yang mendukung keberhasilan.</li>
+<li>Adil dan sensitif budaya/bahasa: perhitungkan bahasa rumah, pengalaman belajar, kesempatan mengakses pembelajaran, dan latar budaya.</li>
+<li>Rahasia dan bermartabat: simpan data secara aman, batasi akses, dan hindari membicarakan dugaan kebutuhan di depan teman.</li>
+<li>Tidak diskriminatif: identifikasi digunakan untuk memperbaiki dukungan, bukan menolak penerimaan atau memisahkan peserta didik.</li>
+<li>Berulang dan dinamis: satu pengamatan bukan kesimpulan; lakukan pemantauan dan tinjau ulang.</li>
+</ul>
+<h3 class="sub">3.4 Area yang perlu diidentifikasi</h3>
+<div class="tbl"><table><thead><tr><th>Area</th><th>Contoh aspek pengamatan</th></tr></thead><tbody>
+<tr><td>Akses sensorik</td><td>Respons terhadap informasi visual/auditori, akses pada bahan dan instruksi</td></tr>
+<tr><td>Komunikasi dan bahasa</td><td>Memahami pesan, mengekspresikan gagasan, percakapan, penggunaan AAC</td></tr>
+<tr><td>Motorik dan mobilitas</td><td>Berjalan, berpindah, duduk, koordinasi, menulis, manipulasi alat</td></tr>
+<tr><td>Kognitif dan akademik</td><td>Perhatian, memori kerja, pemecahan masalah, membaca, menulis, matematika</td></tr>
+<tr><td>Sosial-emosional</td><td>Interaksi, regulasi emosi, rasa aman, relasi, respons terhadap perubahan</td></tr>
+<tr><td>Perilaku adaptif dan kemandirian</td><td>Mengurus diri, mengorganisasi perlengkapan, mengikuti rutinitas, keselamatan</td></tr>
+<tr><td>Sensorik dan lingkungan</td><td>Sensitivitas suara/cahaya/tekstur, keramaian, tata ruang, aksesibilitas</td></tr>
+<tr><td>Kekuatan dan minat</td><td>Bidang yang dikuasai, motivasi, strategi yang efektif, aspirasi peserta didik</td></tr>
+</tbody></table></div>
+<h3 class="sub">3.5 Tahapan prosedur identifikasi</h3>
+<ol class="lst">
+<li>Menelaah data awal: hasil belajar, kehadiran, catatan guru, karya peserta didik, dan informasi relevan yang tersedia.</li>
+<li>Melakukan observasi terencana: tentukan perilaku/kemampuan yang diamati, situasi, durasi, dan cara pencatatan.</li>
+<li>Melakukan percakapan/wawancara: dengarkan perspektif peserta didik dan keluarga secara tidak menghakimi.</li>
+<li>Mengumpulkan contoh pekerjaan dan respons pembelajaran: bandingkan kinerja pada tugas yang berbeda serta dukungan yang diberikan.</li>
+<li>Menganalisis konteks: periksa apakah hambatan berkaitan dengan akses, bahasa pengantar, metode mengajar, relasi, kesehatan, atau faktor lingkungan.</li>
+<li>Memberikan dukungan awal yang wajar: jangan menunda penyesuaian sederhana yang jelas dibutuhkan sambil menunggu proses lanjutan.</li>
+<li>Membahas temuan dalam tim: guru kelas/mapel, BK, GPK, pimpinan sekolah, keluarga, dan ahli sesuai kebutuhan.</li>
+<li>Menentukan tindak lanjut: pemantauan, asesmen pendidikan yang lebih mendalam, konsultasi/rujukan profesional, dan penyusunan profil belajar.</li>
+<li>Mengevaluasi hasil: periksa apakah dukungan meningkatkan akses, partisipasi, kemajuan, dan kesejahteraan peserta didik.</li>
+</ol>
+<h3 class="sub">3.6 Teknik dan sumber data</h3>
+<div class="tbl"><table><thead><tr><th>Teknik</th><th>Cara penggunaan</th><th>Catatan kehati-hatian</th></tr></thead><tbody>
+<tr><td>Observasi langsung</td><td>Mengamati peserta didik pada kegiatan autentik dan mencatat kejadian spesifik</td><td>Hindari menyimpulkan dari satu kejadian atau situasi yang tidak biasa</td></tr>
+<tr><td>Wawancara keluarga</td><td>Menggali riwayat perkembangan, bahasa yang digunakan, kesehatan relevan, minat, dan strategi di rumah</td><td>Jaga privasi; tanyakan hanya informasi yang relevan</td></tr>
+<tr><td>Percakapan dengan peserta didik</td><td>Menanyakan pengalaman belajar, kesulitan, preferensi, dan bentuk bantuan yang dirasa berguna</td><td>Gunakan bahasa dan media komunikasi yang dapat diakses</td></tr>
+<tr><td>Analisis hasil karya</td><td>Menelaah tugas, catatan, tulisan, rekaman presentasi, dan pola kesalahan</td><td>Bandingkan dengan kesempatan belajar dan instruksi yang diberikan</td></tr>
+<tr><td>Daftar cek/saringan</td><td>Menggunakan instrumen yang sesuai untuk memandu pengamatan</td><td>Bukan alat diagnosis; perhatikan validitas, usia, bahasa, dan konteks</td></tr>
+<tr><td>Asesmen fungsional/akademik</td><td>Memeriksa keterampilan yang dibutuhkan dalam aktivitas belajar dan keseharian</td><td>Lakukan sesuai kompetensi; rujuk ahli untuk pemeriksaan khusus</td></tr>
+<tr><td>Telaah dokumen</td><td>Mengkaji catatan pembelajaran, laporan profesional yang dibagikan dengan persetujuan, dan rencana dukungan sebelumnya</td><td>Batasi akses dan hindari menyebarkan dokumen sensitif</td></tr>
+</tbody></table></div>
+<h3 class="sub">3.7 Contoh indikator pengamatan awal</h3>
+<p>Indikator berikut adalah petunjuk untuk memperdalam pengamatan, bukan kriteria diagnosis atau daftar yang dapat digunakan untuk menetapkan kategori secara otomatis.</p>
+<div class="tbl"><table><thead><tr><th>Area</th><th>Contoh indikator yang dapat dicatat</th><th>Pertanyaan tindak lanjut</th></tr></thead><tbody>
+<tr><td>Penglihatan</td><td>Sering mendekatkan bahan, kesulitan menyalin dari papan, melewatkan informasi visual</td><td>Apakah ukuran, kontras, pencahayaan, atau posisi memengaruhi kinerja?</td></tr>
+<tr><td>Pendengaran/komunikasi</td><td>Sering tidak merespons instruksi lisan dalam situasi bising</td><td>Apakah instruksi tertulis/visual membantu? Apakah peserta didik dapat melihat wajah pembicara?</td></tr>
+<tr><td>Motorik</td><td>Waktu menulis sangat lama atau kesulitan berpindah ruang</td><td>Apakah alternatif mengetik/lisan atau penyesuaian ruang meningkatkan partisipasi?</td></tr>
+<tr><td>Membaca</td><td>Kesulitan akurasi/kelancaran yang menetap meski sudah diajar</td><td>Bagaimana riwayat pengajaran, bahasa, dan respons terhadap pengajaran eksplisit?</td></tr>
+<tr><td>Perhatian/organisasi</td><td>Sering kehilangan urutan tugas dan tidak menyelesaikan pekerjaan panjang</td><td>Apakah tugas tersegmentasi dan checklist memperbaiki penyelesaian?</td></tr>
+<tr><td>Komunikasi sosial</td><td>Kesulitan mengikuti percakapan kelompok atau memahami instruksi implisit</td><td>Apakah aturan percakapan eksplisit dan dukungan visual membantu?</td></tr>
+<tr><td>Regulasi emosi</td><td>Menghindari kegiatan tertentu atau menunjukkan distress berulang</td><td>Apa pemicu, fungsi perilaku, dan kondisi yang membuat peserta didik merasa aman?</td></tr>
+</tbody></table></div>
+<h3 class="sub">3.8 Menyusun profil belajar peserta didik</h3>
+<p>Profil belajar merangkum informasi yang relevan untuk merancang pembelajaran dan dukungan. Profil sebaiknya ditulis dengan bahasa netral, konkret, dan berorientasi pada kebutuhan. Hindari label yang merendahkan, dugaan diagnosis, atau penilaian moral.</p>
+<ul class="lst">
+<li>Identitas pendidikan minimum yang diperlukan dan tanggal pembaruan profil.</li>
+<li>Kekuatan, minat, aspirasi, dan aktivitas yang disukai.</li>
+<li>Cara komunikasi yang digunakan dan cara terbaik menyampaikan instruksi.</li>
+<li>Kompetensi akademik dan fungsional yang telah dikuasai.</li>
+<li>Situasi/tugas yang menimbulkan hambatan dan bukti pengamatan.</li>
+<li>Penyesuaian yang telah dicoba serta hasilnya.</li>
+<li>Akomodasi yang disepakati, penanggung jawab, dan jadwal evaluasi.</li>
+<li>Perspektif peserta didik dan keluarga, termasuk prioritas mereka.</li>
+</ul>
+<h3 class="sub">3.9 Rujukan dan kolaborasi profesional</h3>
+<p>Guru perlu merujuk atau berkonsultasi apabila kebutuhan pemeriksaan melampaui kompetensi pendidikan, misalnya pemeriksaan penglihatan/pendengaran, evaluasi perkembangan, penilaian psikologis, pemeriksaan kesehatan, terapi wicara, fisioterapi, atau okupasi terapi. Rujukan dilakukan dengan komunikasi yang menghormati keluarga, menjelaskan alasan dan tujuan, serta mengikuti ketentuan persetujuan dan perlindungan data.</p>
+<p>Rujukan bukan berarti sekolah melepaskan tanggung jawab. Sekolah tetap perlu menyediakan dukungan pendidikan yang berada dalam kewenangannya, mendiskusikan rekomendasi profesional yang relevan, dan mengevaluasi dampaknya pada proses belajar.</p>
+<h3 class="sub">3.10 Kesalahan umum dalam identifikasi</h3>
+<ul class="lst">
+<li>Menyamakan nilai rendah dengan disabilitas intelektual atau kesulitan belajar.</li>
+<li>Menganggap peserta didik yang diam, aktif, atau tidak menatap mata pasti memiliki kondisi tertentu.</li>
+<li>Mengandalkan satu tes, satu laporan, atau satu kejadian.</li>
+<li>Mengabaikan kualitas pengajaran, bahasa pengantar, akses bahan ajar, dan faktor sosial-ekonomi.</li>
+<li>Menggunakan daftar cek sebagai alat diagnosis.</li>
+<li>Membicarakan dugaan kondisi peserta didik secara terbuka atau memberi label di kelas.</li>
+<li>Menunda akomodasi sederhana sampai ada surat diagnosis.</li>
+<li>Menganggap semua peserta didik dalam satu kategori membutuhkan strategi yang sama.</li>
+</ul><div class="finish">✓ Selesai membaca bagian ini</div></section><section class="chapter" id="bab-7"><small>BAGIAN 07</small><h2>BAB IV. DARI IDENTIFIKASI KE LAYANAN PEMBELAJARAN</h2><h3 class="sub">4.1 Merancang akomodasi berdasarkan hambatan fungsional</h3>
+<p>Akomodasi ditentukan berdasarkan tugas belajar dan hambatan akses yang dialami, bukan semata-mata nama diagnosis. Sebagai contoh, peserta didik dengan hambatan pendengaran dapat membutuhkan caption untuk video; peserta didik lain dengan kondisi serupa mungkin lebih membutuhkan juru bahasa isyarat atau pengaturan diskusi. Keputusan harus individual.</p>
+<div class="tbl"><table><thead><tr><th>Komponen</th><th>Contoh penyesuaian</th></tr></thead><tbody>
+<tr><td>Lingkungan fisik</td><td>Jalur akses, ruang gerak, pencahayaan, pengurangan kebisingan, tempat duduk</td></tr>
+<tr><td>Penyajian informasi</td><td>Teks, audio, visual, demonstrasi, bahasa sederhana, format aksesibel</td></tr>
+<tr><td>Respons peserta didik</td><td>Jawaban lisan, tulisan, ketikan, rekaman audio/video, AAC, demonstrasi praktik</td></tr>
+<tr><td>Waktu dan jadwal</td><td>Waktu tambahan, jeda, fleksibilitas tenggat, transisi yang lebih terstruktur</td></tr>
+<tr><td>Organisasi pembelajaran</td><td>Tugas bertahap, agenda visual, contoh kerja, checklist, pengulangan</td></tr>
+<tr><td>Penilaian</td><td>Penyesuaian cara dan kondisi ujian tanpa mengubah kompetensi inti yang diukur</td></tr>
+<tr><td>Dukungan sosial</td><td>Teman sebaya pendukung secara sukarela, kelompok kooperatif, edukasi anti-perundungan</td></tr>
+</tbody></table></div>
+<h3 class="sub">4.2 Diferensiasi, modifikasi, dan akomodasi</h3>
+<p>Diferensiasi adalah variasi cara guru menyediakan proses, dukungan, atau pilihan agar peserta didik dengan kesiapan dan profil berbeda dapat mencapai tujuan. Akomodasi mengubah cara peserta didik mengakses pembelajaran atau menunjukkan kompetensi tanpa harus mengubah standar/tujuan esensial. Modifikasi mengubah target, tingkat kompleksitas, atau sebagian isi pembelajaran berdasarkan kebutuhan dan hasil asesmen. Pilihan harus direncanakan, didokumentasikan, dan ditinjau berkala.</p>
+<h3 class="sub">4.3 Universal Design for Learning (UDL)</h3>
+<p>Universal Design for Learning (UDL) mendorong perencanaan pembelajaran yang sejak awal menyediakan beragam cara untuk: (1) melibatkan peserta didik; (2) menyajikan informasi; dan (3) peserta didik mengekspresikan pemahaman. Pendekatan ini mengurangi hambatan yang dapat diprediksi, namun tidak menggantikan akomodasi individual ketika diperlukan.</p>
+<ul class="lst">
+<li>Beragam representasi: teks, gambar, audio, video ber-caption, model konkret, dan penjelasan verbal.</li>
+<li>Beragam cara aksi dan ekspresi: menulis, berbicara, mengetik, membuat model, presentasi, atau menggunakan AAC.</li>
+<li>Beragam cara keterlibatan: pilihan topik, relevansi kehidupan nyata, tantangan bertingkat, kerja mandiri/kelompok, dan umpan balik.</li>
+</ul>
+<h3 class="sub">4.4 Program Pendidikan Individual (PPI)</h3>
+<p>PPI merupakan rencana pembelajaran yang dirancang secara individual ketika dukungan umum dan akomodasi kelas belum cukup untuk memenuhi kebutuhan peserta didik. Dokumen PPI idealnya memuat profil awal, kekuatan dan kebutuhan prioritas, tujuan jangka pendek/panjang, strategi dan layanan, penanggung jawab, sumber daya, cara mengukur kemajuan, serta jadwal evaluasi. Penyusunannya dilakukan bersama keluarga dan peserta didik sejauh memungkinkan.</p>
+<h3 class="sub">4.5 Pemantauan kemajuan</h3>
+<p>Kemajuan dipantau melalui indikator yang dapat diamati, misalnya peningkatan akurasi membaca, jumlah langkah tugas yang dapat dilakukan mandiri, frekuensi penggunaan strategi komunikasi, keterlibatan dalam diskusi, atau kemampuan berpindah ruang secara aman. Gunakan data awal sebagai pembanding, catat dukungan yang diberikan, dan tinjau apakah strategi perlu dipertahankan, diubah, atau dihentikan.</p>
+<h3 class="sub">4.6 Peran pemangku kepentingan</h3>
+<div class="tbl"><table><thead><tr><th>Pihak</th><th>Peran utama</th></tr></thead><tbody>
+<tr><td>Peserta didik</td><td>Menyampaikan pengalaman, preferensi, tujuan, dan bentuk dukungan yang membantu sesuai kapasitas komunikasi.</td></tr>
+<tr><td>Keluarga</td><td>Berbagi informasi perkembangan dan strategi yang efektif; ikut merencanakan dukungan.</td></tr>
+<tr><td>Guru kelas/mapel</td><td>Mengamati, melakukan penyesuaian pembelajaran, mendokumentasikan kemajuan, dan berkolaborasi.</td></tr>
+<tr><td>Guru BK</td><td>Mendukung aspek sosial-emosional, konsultasi, dan koordinasi layanan sesuai kewenangan.</td></tr>
+<tr><td>Guru Pembimbing Khusus</td><td>Memberi dukungan keahlian pendidikan khusus, membantu asesmen pendidikan dan adaptasi pembelajaran.</td></tr>
+<tr><td>Kepala satuan pendidikan/ULD</td><td>Mengkoordinasikan kebijakan, aksesibilitas, sumber daya, akomodasi yang layak, dan jejaring layanan.</td></tr>
+<tr><td>Tenaga profesional</td><td>Melakukan pemeriksaan/asesmen sesuai bidang keahlian dan memberi rekomendasi profesional.</td></tr>
+</tbody></table></div><div class="finish">✓ Selesai membaca bagian ini</div></section><section class="chapter" id="bab-8"><small>BAGIAN 08</small><h2>BAB V. STUDI KASUS DAN APLIKASI</h2><h3 class="sub">5.1 Kasus 1: Kesulitan membaca</h3>
+<p>Seorang peserta didik kelas IV memahami materi ketika dijelaskan secara lisan dan mampu menjawab pertanyaan secara verbal. Namun, ia membaca lebih lambat daripada teman sekelas, sering menebak kata, dan menghindari tugas membaca nyaring. Guru telah melihat pola ini selama beberapa bulan.</p>
+<p>Analisis yang tepat: catat jenis kesalahan, tingkat kesulitan teks, kesempatan pengajaran, respons terhadap pengajaran eksplisit, dan kemampuan memahami informasi melalui audio. Jangan langsung menyimpulkan disleksia. Coba dukungan pembelajaran membaca yang terstruktur, bahan audio bila sesuai, serta diskusikan asesmen lebih lanjut dengan keluarga dan tim sekolah.</p>
+<h3 class="sub">5.2 Kasus 2: Kesulitan mengikuti instruksi</h3>
+<p>Peserta didik sering tidak memulai tugas setelah instruksi lisan panjang. Ketika guru menuliskan tiga langkah di papan dan memberi checklist, ia dapat menyelesaikan tugas dengan lebih mandiri.</p>
+<p>Analisis: temuan menunjukkan bahwa format instruksi memengaruhi akses. Catat apakah pola terjadi pada semua mata pelajaran dan situasi. Terapkan instruksi singkat, visual, dan bertahap; pantau dampaknya. Jangan menyimpulkan ADHD hanya dari perilaku tersebut.</p>
+<h3 class="sub">5.3 Kasus 3: Sensitivitas sensorik dan perubahan rutinitas</h3>
+<p>Peserta didik menjadi sangat gelisah ketika jadwal berubah mendadak dan menutup telinga saat acara sekolah berlangsung di aula yang ramai. Ia dapat mengerjakan tugas dengan baik ketika agenda diberitahukan lebih awal.</p>
+<p>Analisis: identifikasi pemicu lingkungan, respons peserta didik, durasi, dan strategi pemulihan. Berikan jadwal visual, pemberitahuan perubahan, opsi tempat lebih tenang, dan akses jeda. Jika diperlukan, lakukan asesmen lebih mendalam bersama keluarga dan profesional.</p>
+<h3 class="sub">5.4 Kasus 4: Hambatan mobilitas</h3>
+<p>Seorang peserta didik menggunakan alat bantu mobilitas. Ruang kelas berada di lantai atas dan perpindahan antarkelas membuatnya sering terlambat.</p>
+<p>Analisis: hambatan utama berada pada akses fisik dan organisasi sekolah, bukan semata kemampuan peserta didik. Solusi dapat berupa pemindahan kelas ke lokasi aksesibel, penataan jadwal, jalur aman, dan rencana evakuasi.</p>
+<h3 class="sub">5.5 Pertanyaan diskusi kasus</h3>
+<ol class="lst">
+<li>Data apa yang masih perlu dikumpulkan sebelum menyusun kesimpulan?</li>
+<li>Bagaimana membedakan hambatan yang berasal dari kondisi individu dan hambatan yang diciptakan lingkungan?</li>
+<li>Kekuatan dan minat apa yang dapat dimanfaatkan sebagai titik awal pembelajaran?</li>
+<li>Akomodasi apa yang dapat langsung diterapkan tanpa menunggu diagnosis?</li>
+<li>Kapan sekolah perlu melakukan konsultasi atau rujukan profesional?</li>
+<li>Bagaimana melibatkan suara peserta didik dan keluarga secara bermartabat?</li>
+</ol><div class="finish">✓ Selesai membaca bagian ini</div></section><section class="chapter" id="bab-9"><small>BAGIAN 09</small><h2>BAB VI. CONTOH INSTRUMEN IDENTIFIKASI AWAL</h2><p>Instrumen ini merupakan format pencatatan pedagogis sederhana. Instrumen tidak tervalidasi sebagai alat diagnosis dan tidak boleh digunakan untuk menetapkan kategori disabilitas. Sekolah dapat menyesuaikannya dengan kebijakan, jenjang, dan kebutuhan peserta didik.</p>
+<h3 class="sub">6.1 Lembar observasi ringkas</h3>
+<div class="tbl"><table><thead><tr><th>Informasi</th><th>Isian</th></tr></thead><tbody>
+<tr><td>Nama/inisial peserta didik</td><td>................................................................................</td></tr>
+<tr><td>Kelas/tanggal pengamatan</td><td>................................................................................</td></tr>
+<tr><td>Pengamat dan konteks kegiatan</td><td>................................................................................</td></tr>
+<tr><td>Kekuatan/minat yang teramati</td><td>................................................................................</td></tr>
+<tr><td>Tugas/kegiatan yang diamati</td><td>................................................................................</td></tr>
+<tr><td>Perilaku atau performa faktual</td><td>................................................................................</td></tr>
+<tr><td>Frekuensi/durasi/kondisi pemicu</td><td>................................................................................</td></tr>
+<tr><td>Dukungan yang telah dicoba</td><td>................................................................................</td></tr>
+<tr><td>Respons setelah dukungan</td><td>................................................................................</td></tr>
+<tr><td>Hal yang perlu ditelusuri lebih lanjut</td><td>................................................................................</td></tr>
+</tbody></table></div>
+<h3 class="sub">6.2 Format catatan ABC untuk memahami perilaku</h3>
+<p>Catatan ABC (Antecedent–Behavior–Consequence) membantu menggambarkan konteks perilaku secara objektif. Catatan ini bukan alat diagnosis dan tidak boleh digunakan untuk menghukum peserta didik.</p>
+<div class="tbl"><table><thead><tr><th>A: Sebelum kejadian</th><th>B: Perilaku yang terlihat</th><th>C: Setelah kejadian</th></tr></thead><tbody>
+<tr><td>Apa yang terjadi tepat sebelumnya? Tugas, instruksi, perubahan, suara, interaksi?</td><td>Apa yang dilakukan/diucapkan peserta didik? Gunakan deskripsi faktual.</td><td>Apa respons lingkungan? Apa yang terjadi pada tugas atau interaksi?</td></tr>
+</tbody></table></div>
+<h3 class="sub">6.3 Format rencana tindak lanjut</h3>
+<div class="tbl"><table><thead><tr><th>Komponen</th><th>Rencana</th></tr></thead><tbody>
+<tr><td>Kebutuhan prioritas</td><td>................................................................................</td></tr>
+<tr><td>Tujuan yang dapat diamati</td><td>................................................................................</td></tr>
+<tr><td>Akomodasi/strategi</td><td>................................................................................</td></tr>
+<tr><td>Penanggung jawab</td><td>................................................................................</td></tr>
+<tr><td>Waktu dan frekuensi</td><td>................................................................................</td></tr>
+<tr><td>Indikator kemajuan</td><td>................................................................................</td></tr>
+<tr><td>Tanggal evaluasi</td><td>................................................................................</td></tr>
+<tr><td>Masukan peserta didik/keluarga</td><td>................................................................................</td></tr>
+</tbody></table></div>
+<h3 class="sub">6.4 Etika penggunaan data</h3>
+<ul class="lst">
+<li>Kumpulkan data minimum yang diperlukan untuk kepentingan pendidikan.</li>
+<li>Jelaskan tujuan pengumpulan informasi kepada keluarga dan peserta didik dengan bahasa yang mudah dipahami.</li>
+<li>Simpan catatan secara aman dan batasi akses pada pihak yang berkepentingan.</li>
+<li>Jangan menyebarkan foto, video, laporan, atau informasi kesehatan tanpa dasar persetujuan dan kewenangan.</li>
+<li>Gunakan bahasa deskriptif, misalnya “membutuhkan instruksi tertulis untuk menyelesaikan tiga langkah”, bukan “tidak mampu” atau “malas”.</li>
+<li>Perbarui profil ketika kebutuhan dan strategi berubah; jangan menjadikan catatan lama sebagai identitas permanen.</li>
+</ul><div class="finish">✓ Selesai membaca bagian ini</div></section><section class="chapter" id="bab-10"><small>BAGIAN 10</small><h2>BAB VII. RANGKUMAN</h2><ul class="lst">
+<li>PDBK adalah istilah berorientasi dukungan pendidikan; kebutuhan setiap peserta didik bersifat individual dan dapat berubah.</li>
+<li>Kategori kebutuhan khusus membantu memahami kemungkinan hambatan, tetapi tidak menggambarkan seluruh potensi seseorang.</li>
+<li>Karakteristik harus dibaca sebagai petunjuk pengamatan, bukan dasar diagnosis oleh guru.</li>
+<li>Identifikasi merupakan penjaringan awal; asesmen pendidikan memetakan profil belajar; diagnosis klinis dilakukan oleh tenaga profesional yang berwenang.</li>
+<li>Identifikasi yang baik bersifat berbasis bukti, multisumber, multikonteks, menghargai kekuatan, menjaga privasi, dan tidak diskriminatif.</li>
+<li>Akomodasi yang layak dirancang berdasarkan hambatan fungsional dan tujuan pembelajaran.</li>
+<li>Keberhasilan pendidikan inklusif menuntut kolaborasi peserta didik, keluarga, guru, pimpinan satuan pendidikan, ULD, dan tenaga profesional.</li>
+</ul><div class="finish">✓ Selesai membaca bagian ini</div></section><section class="chapter" id="bab-11"><small>BAGIAN 11</small><h2>BAB VIII. LATIHAN DAN EVALUASI</h2><h3 class="sub">8.1 Soal pemahaman konsep</h3>
+<p>1. Jelaskan pengertian PDBK dengan menekankan perspektif kebutuhan dukungan pendidikan.</p>
+<p>2. Uraikan perbedaan antara identifikasi awal, asesmen pendidikan, dan diagnosis profesional.</p>
+<p>3. Sebutkan minimal enam kelompok kebutuhan khusus dan jelaskan satu karakteristik belajar yang mungkin muncul pada masing-masing kelompok.</p>
+<p>4. Mengapa hambatan belajar perlu dipahami melalui interaksi antara karakteristik individu dan lingkungan?</p>
+<p>5. Jelaskan makna akomodasi yang layak dan berikan empat contoh dalam pembelajaran.</p>
+<p>6. Mengapa guru tidak boleh menetapkan diagnosis berdasarkan satu perilaku atau satu hasil tes?</p>
+<p>7. Jelaskan pentingnya melibatkan peserta didik dan keluarga dalam penyusunan profil belajar.</p>
+<p>8. Apa perbedaan akomodasi dan modifikasi pembelajaran?</p>
+<h3 class="sub">8.2 Soal analisis/HOTS</h3>
+<p>1. Di sebuah kelas, seorang peserta didik jarang menyelesaikan tugas tertulis, tetapi dapat menjelaskan konsep dengan sangat baik secara lisan. Susun hipotesis pedagogis yang mungkin, data tambahan yang perlu dikumpulkan, dan akomodasi awal yang dapat dicoba tanpa memberi diagnosis.</p>
+<p>2. Seorang peserta didik sering meninggalkan tempat duduk ketika pembelajaran berlangsung. Analisis sekurang-kurangnya empat kemungkinan faktor individu maupun lingkungan yang dapat memengaruhi perilaku tersebut. Rancang observasi yang adil dan strategi dukungan.</p>
+<p>3. Sekolah menerima peserta didik pengguna kursi roda, tetapi ruang kelas dan laboratorium sulit diakses. Analisis tanggung jawab sekolah dari perspektif hak pendidikan dan akomodasi yang layak. Susun prioritas perbaikan.</p>
+<p>4. Guru menduga seorang peserta didik autistik karena tidak melakukan kontak mata dan menyukai rutinitas. Evaluasilah kelemahan kesimpulan tersebut dan jelaskan prosedur identifikasi yang etis.</p>
+<p>5. Rancang contoh profil belajar singkat untuk peserta didik dengan hambatan pendengaran. Cantumkan kekuatan, hambatan akses, preferensi komunikasi, akomodasi, serta indikator evaluasi.</p>
+<p>6. Diskusikan bagaimana sekolah dapat memastikan bahwa identifikasi tidak berubah menjadi pelabelan, diskriminasi, atau alasan untuk menolak peserta didik.</p>
+<h3 class="sub">8.3 Tugas proyek kelompok</h3>
+<p>Lakukan audit aksesibilitas sederhana terhadap satu ruang belajar atau layanan pendidikan. Identifikasi hambatan fisik, informasi/komunikasi, metode pembelajaran, dan sikap. Susun laporan yang memuat bukti observasi, dampak terhadap partisipasi, rekomendasi akomodasi, pihak yang bertanggung jawab, serta indikator keberhasilan. Jangan mengumpulkan atau mempublikasikan data pribadi peserta didik.</p>
+<h3 class="sub">8.4 Kriteria penilaian proyek</h3>
+<div class="tbl"><table><thead><tr><th>Aspek</th><th>Bobot</th><th>Indikator</th></tr></thead><tbody>
+<tr><td>Ketepatan identifikasi hambatan</td><td>25%</td><td>Temuan berbasis observasi, spesifik, tidak menghakimi</td></tr>
+<tr><td>Analisis hak dan kebutuhan</td><td>20%</td><td>Menghubungkan hambatan dengan akses, partisipasi, dan akomodasi</td></tr>
+<tr><td>Kelayakan rekomendasi</td><td>25%</td><td>Solusi realistis, terukur, dan berorientasi peserta didik</td></tr>
+<tr><td>Kolaborasi dan etika</td><td>15%</td><td>Memperhatikan privasi, suara pengguna, dan kerja tim</td></tr>
+<tr><td>Komunikasi laporan</td><td>15%</td><td>Sistematis, jelas, dan menggunakan rujukan yang dapat diverifikasi</td></tr>
+</tbody></table></div><div class="finish">✓ Selesai membaca bagian ini</div></section><section class="chapter" id="bab-12"><small>BAGIAN 12</small><h2>DAFTAR PUSTAKA DAN RUJUKAN TERPILIH</h2><ol class="lst">
+<li>Republik Indonesia. (1945). Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. JDIH/Portal Peraturan Perundang-undangan.</li>
+<li>Republik Indonesia. (2003). Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional. https://peraturan.bpk.go.id/</li>
+<li>Republik Indonesia. (2016). Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas. https://peraturan.bpk.go.id/Details/37251/uu-no-8-tahun-2016</li>
+<li>Republik Indonesia. (2020). Peraturan Pemerintah Nomor 13 Tahun 2020 tentang Akomodasi yang Layak untuk Peserta Didik Penyandang Disabilitas. https://peraturan.bpk.go.id/</li>
+<li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2023). Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 48 Tahun 2023 tentang Akomodasi yang Layak untuk Peserta Didik Penyandang Disabilitas pada Satuan Pendidikan Anak Usia Dini Formal, Pendidikan Dasar, Pendidikan Menengah, dan Pendidikan Tinggi. Basis Data Peraturan BPK. https://peraturan.bpk.go.id/Details/285711/permendikbudriset-no-48-tahun-2023</li>
+<li>Badan Standar, Kurikulum, dan Asesmen Pendidikan. (2022). Panduan pelaksanaan pendidikan inklusif. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. https://repositori.kemendikdasmen.go.id/36479/1/Panduan-Pelaksanaan-Pendidikan-Inklusif.pdf</li>
+<li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (2021). Profil Belajar Siswa: Instrumen dan panduan pengisian. Direktorat Guru Pendidikan Menengah dan Pendidikan Khusus. https://gtkdikmendiksus.kemendikdasmen.go.id/profil-belajar-siswa/</li>
+<li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. (n.d.). Identifikasi dan asesmen. PAUDPEDIA. https://paudpedia.kemendikdasmen.go.id/uploads/anggun/images/laporan/Identifikasi_dan_Asesmen.pdf</li>
+<li>UNESCO. (2020). Global education monitoring report 2020: Inclusion and education—All means all. UNESCO. https://unesdoc.unesco.org/ark:/48223/pf0000373718</li>
+<li>World Health Organization. (2001). International classification of functioning, disability and health (ICF). WHO. https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health</li>
+<li>World Health Organization. (2007). International classification of functioning, disability and health: Children &amp; youth version (ICF-CY). WHO. https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health</li>
+<li>Centers for Disease Control and Prevention. (2024). Autism spectrum disorder (ASD): Signs and symptoms. CDC. https://www.cdc.gov/autism/signs-symptoms/</li>
+<li>Centers for Disease Control and Prevention. (2024). ADHD: Symptoms and diagnosis. CDC. https://www.cdc.gov/adhd/about/</li>
+</ol><div class="finish">✓ Selesai membaca bagian ini</div></section><section class="chapter" id="bab-13"><small>BAGIAN 13</small><h2>CATATAN AKADEMIK DAN PEMBARUAN</h2><p>Materi ini disusun sebagai bahan ajar pendidikan, bukan instrumen diagnosis, pedoman terapi, atau pengganti konsultasi profesional. Klasifikasi dan contoh karakteristik disajikan untuk membantu guru merencanakan dukungan awal. Untuk keputusan individual, gunakan asesmen yang sesuai, konsultasikan kepada tenaga profesional yang berwenang, dan periksa kembali peraturan serta pedoman resmi terbaru.</p>
+<p>Catatan regulasi: Permendikbudristek Nomor 48 Tahun 2023 tercatat berlaku pada basis data peraturan BPK dan secara eksplisit mencabut Permendiknas Nomor 70 Tahun 2009. Rujukan regulasi lain hendaknya diperiksa status dan perubahan terakhirnya melalui JDIH/BPK sebelum digunakan dalam dokumen kebijakan satuan pendidikan.</p><div class="finish">✓ Selesai membaca bagian ini</div></section>
+<section id="visual-alur"><div class="panel"><span class="eyebrow">ALUR PRAKTIS</span><h2>Alur Identifikasi Awal PDBK</h2><p>Gunakan alur ini sebagai proses berulang, bukan prosedur untuk memberi label atau diagnosis.</p><div class="flow">
+<div class="node"><b>01</b><strong>Data awal</strong><small>Hasil belajar, kehadiran, karya, dan catatan guru.</small></div><div class="arrow">↓</div><div class="node"><b>02</b><strong>Observasi</strong><small>Amati perilaku dan konteks secara faktual.</small></div><div class="arrow">↓</div><div class="node"><b>03</b><strong>Dialog</strong><small>Dengarkan peserta didik dan keluarga.</small></div><div class="arrow">↓</div><div class="node"><b>04</b><strong>Analisis</strong><small>Telusuri kekuatan, hambatan, dan faktor lingkungan.</small></div><div class="arrow">↓</div><div class="node"><b>05</b><strong>Dukungan awal</strong><small>Uji akomodasi yang relevan.</small></div><div class="arrow">↓</div><div class="node"><b>06</b><strong>Kolaborasi</strong><small>Tim sekolah, keluarga, dan ahli sesuai kebutuhan.</small></div><div class="arrow">↓</div><div class="node"><b>07</b><strong>Tindak lanjut</strong><small>Pantau, lakukan asesmen lanjut, atau rujukan.</small></div></div><div class="return">↻ Evaluasi hasil dukungan dan perbarui profil belajar secara berkala</div></div>
+<div class="panel" style="background:linear-gradient(140deg,#f1faf4,#fff)"><span class="eyebrow">SIKLUS PERBAIKAN</span><h2>Siklus Dukungan Pembelajaran Inklusif</h2><div class="cycle"><div><b>1</b><strong>Kenali</strong><small>Profil, kekuatan, kebutuhan</small></div><div><b>2</b><strong>Rencanakan</strong><small>Tujuan dan akomodasi</small></div><div><b>3</b><strong>Laksanakan</strong><small>Pembelajaran aksesibel</small></div><div><b>4</b><strong>Pantau</strong><small>Data kemajuan</small></div><div><b>5</b><strong>Perbaiki</strong><small>Sesuaikan dukungan</small></div></div></div></section>
+<section class="quiz" id="cek"><span class="eyebrow">CEK PEMAHAMAN</span><h2>Identifikasi atau diagnosis?</h2><p>Seorang guru mengamati peserta didik kesulitan mengikuti instruksi lisan di kelas yang bising. Tindakan awal yang paling tepat adalah:</p><button class="choice" data-ok="0">Langsung menyimpulkan peserta didik mengalami gangguan pendengaran.</button><button class="choice" data-ok="1">Mencatat konteks, mencoba instruksi visual/tertulis, dan mengumpulkan informasi dari berbagai sumber.</button><button class="choice" data-ok="0">Memberi label dan memisahkan peserta didik dari kelompok.</button><p id="feedback">Pilih satu jawaban untuk melihat umpan balik.</p></section>
+<footer>© Modul Digital Peserta Didik Berkebutuhan Khusus · PBSI FKIP Universitas Islam Malang<br>Disusun untuk mendukung pembelajaran inklusif, aksesibel, dan menghargai keberagaman.</footer></div></main><script>
+const side=document.getElementById('sidebar');
+document.getElementById('menu').addEventListener('click',()=>side.classList.toggle('open'));
+document.getElementById('up').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+document.querySelectorAll('.navlink').forEach(a=>a.addEventListener('click',()=>side.classList.remove('open')));
+function progress(){let max=document.documentElement.scrollHeight-innerHeight;let p=max?Math.round(scrollY/max*100):0;document.getElementById('fill').style.width=p+'%';document.getElementById('pct').textContent=p+'% selesai'}
+addEventListener('scroll',progress);progress();
+document.querySelectorAll('.choice').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.choice').forEach(x=>x.classList.remove('correct','wrong'));let ok=b.dataset.ok==='1';b.classList.add(ok?'correct':'wrong');document.getElementById('feedback').textContent=ok?'Tepat. Identifikasi perlu berbasis konteks dan multisumber; guru dapat mencoba dukungan aksesibel tanpa menetapkan diagnosis.':'Belum tepat. Hindari menyimpulkan kondisi dari satu situasi. Amati konteks, kumpulkan informasi, dan uji dukungan awal.'}));
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('.navlink').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-20% 0px -70% 0px'});
+document.querySelectorAll('.chapter[id],#beranda,#visual-alur,#cek').forEach(s=>obs.observe(s));
+</script></body></html>
